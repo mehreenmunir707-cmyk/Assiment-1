@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<h1>Hello World</h1>
+<body>
+    <script>
+        // Print numbers from 1 to 10 using a for loop
+        for (let i = 1; i <= 10; i++) {
+            console.log(i);
+        }
+
+        // Print all even numbers from 1 to 20
+        for (let i = 1; i <= 20; i++) {
+            if (i % 2 === 0) {
+                console.log(i);
+            }
+        }
+        // multiplication table of 5
+        for (let i = 1; i <= 10; i++) {
+            console.log(`5 x ${i} = ${5 * i}`);
+        }
+
+        // Calculate the sum of numbers from 1 to 50
+        let sum = 0;
+        for (let i = 1; i <= 50; i++) {
+            sum += i;
+        }
+        console.log(`The sum of numbers from 1 to 50 is: ${sum}`);
+
+        // Print numbers in reverse order (10 to 1)
+        for (let i = 10; i >= 1; i--) {
+            console.log(i);
+        }
+
+        // while loop task
+
+        // Print numbers from 1 to 10 using a while loop
+
+        let i = 1;
+        while(i <= 10){
+            console.log(i);
+            i++;
+        }
+
+        // Print all odd numbers from 1 to 20 using a while loop
+       
+        let j = 1;
+        while(j <= 20){
+            if(j % 2 !== 0){
+             console.log(j);
+         }
+           j++;
+         }
+
+//    Calculate the sum of numbers from 1 to 100 using a while loop
+        let sum1 = 0;
+        let k = 1;
+        while(k <= 100){
+            sum1 += k;
+            k++;
+        }
+        console.log(`The sum of numbers from 1 to 100 is: ${sum1}`);
+
+
+        // Print numbers in reverse order (10 to 1)
+
+        let m = 10
+        while(m >= 1){
+            console.log(m);
+            m--;
+        
+        }
+
+        // Create a password checker that keeps asking the user until they enter the correct password (admin123) 
+        let password = "";
+        while(password !== "admin123"){
+            password = prompt("Please enter the password:");
+        }   
+        console.log("Access granted!");
+
+        // 
+    </script>
+</body>
+</html>
